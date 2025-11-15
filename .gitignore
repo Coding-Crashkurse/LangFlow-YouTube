@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments / local env files
+.venv
+.env
+docker.env
+
+# Langflow config artifacts generated at runtime
+langflow-config-dir/*
+!langflow-config-dir/.gitkeep

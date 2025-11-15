@@ -1,0 +1,12 @@
+[project]
+name = "langflowproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langflow>=1.0.45",
+]
+
+[tool.setuptools]
+packages = []
